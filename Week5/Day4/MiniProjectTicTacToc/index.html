@@ -179,17 +179,37 @@
             if (checkWinner(symbol)) {
                 resultMessage.textContent = name + " won!";
                 gameOver = true;
+                document.getElementById("restart").hidden = false; // Added
                 return true;
             }
 
             if (board.every(cell => cell !== "")) {
                 resultMessage.textContent = "Tie game";
                 gameOver = true;
+                document.getElementById("restart").hidden = false; // Added
                 return true;
             }
 
             return false;
-    }
+        }
+        document.getElementById("restart").addEventListener("click", () => {
+        board = ["", "", "", "", "", "", "", "", ""];
+        gameOver = false;
+
+        playerSymbol = undefined;
+        computerSymbol = undefined;
+
+        resultMessage.textContent = "";
+
+        document.querySelectorAll(".box").forEach(box => {
+            box.textContent = "";
+        });
+
+        document.getElementById("chooseX").disabled = false;
+        document.getElementById("chooseO").disabled = false;
+
+        document.getElementById("restart").hidden = true;
+    });
     </script>
 </body>
 </html>
