@@ -1,93 +1,93 @@
-// //Exercise 1: Class with Access Modifiers
+//Exercise 1: Class with Access Modifiers
 
-// class Employee {
-//     private name: string;
-//     private salary: number;
-//     public position: string;
-//     protected department: string;
-
-
-//     constructor(name: string, salary: number, position: string, department: string) {
-//         this.name = name;
-//         this.salary = salary;
-//         this.position = position;
-//         this.department = department;
-//     }
-
-//     public getEmployeeInfo (): string{
-//         return `${this.name} ${this.position}`;
-//     }
-// }
-
-// let employee = new Employee ("Marios", 3000, "Director", "Management");
-// console.log(employee.getEmployeeInfo());
-
-// //Exercise 2: Readonly Properties in a Class
-
-// class Product {
-//     readonly id: number;
-//     public name: string;
-//     public price: number;
-
-//     constructor (id: number, name: string, price: number) {
-//         this.id = id;
-//         this.name = name;
-//         this.price = price;
-//     }
-
-//     getProductInfo() :string {
-//         return `${this.id} ${this.name} ${this.price}`
-//     }
-// }
-
-// let product = new Product (794360, "Babytoy", 30)
-// console.log(product.getProductInfo());
+class Employee {
+    private name: string;
+    private salary: number;
+    public position: string;
+    protected department: string;
 
 
-// product.id = 805811
-// console.log(product.getProductInfo());
+    constructor(name: string, salary: number, position: string, department: string) {
+        this.name = name;
+        this.salary = salary;
+        this.position = position;
+        this.department = department;
+    }
 
-// //Exercise 3: Class Inheritance
+    public getEmployeeInfo (): string{
+        return `${this.name} ${this.position}`;
+    }
+}
 
-// class Animal {
-//     public name: string;
-//         constructor (name: string) {
-//         this.name = name;
-//         }
+let employee = new Employee ("Marios", 3000, "Director", "Management");
+console.log(employee.getEmployeeInfo());
+
+//Exercise 2: Readonly Properties in a Class
+
+class Product {
+    readonly id: number;
+    public name: string;
+    public price: number;
+
+    constructor (id: number, name: string, price: number) {
+        this.id = id;
+        this.name = name;
+        this.price = price;
+    }
+
+    getProductInfo() :string {
+        return `${this.id} ${this.name} ${this.price}`
+    }
+}
+
+let product = new Product (794360, "Babytoy", 30)
+console.log(product.getProductInfo());
+
+
+product.id = 805811
+console.log(product.getProductInfo());
+
+//Exercise 3: Class Inheritance
+
+class Animal {
+    public name: string;
+        constructor (name: string) {
+        this.name = name;
+        }
     
-//     makeSound(): string {
-//         return `A ${this.name}`
-//     }
-// }
+    makeSound(): string {
+        return `A ${this.name}`
+    }
+}
 
-// let animal = new Animal ("dog")
-// console.log(animal.makeSound())
+let animal = new Animal ("dog")
+console.log(animal.makeSound())
 
-// class Dog extends Animal {
-//     constructor (name: string){
-//     super(name)
-//     }   
+class Dog extends Animal {
+    constructor (name: string){
+    super(name)
+    }   
 
-//     override makeSound(): string {
-//         return "bark"
-//     }
-// }
+    override makeSound(): string {
+        return "bark"
+    }
+}
 
-// let dog = new Dog ("dog");
-// console.log(dog.makeSound())
+let dog = new Dog ("dog");
+console.log(dog.makeSound())
 
-// // Exercise 4: Static Properties and Methods
-// class Calculator {
-//     static add(a: number, b: number): number{
-//         return a + b;
-//     }
-//     static subtract(a: number, b: number): number {
-//         return a - b;    
-//     }
-// }
+// Exercise 4: Static Properties and Methods
+class Calculator {
+    static add(a: number, b: number): number{
+        return a + b;
+    }
+    static subtract(a: number, b: number): number {
+        return a - b;    
+    }
+}
 
-// console.log(Calculator.add(10,5));
-// console.log(Calculator.subtract(10,5));
+console.log(Calculator.add(10,5));
+console.log(Calculator.subtract(10,5));
 
 //Exercise 5: Extending Interfaces with Optional and Readonly Properties
 
