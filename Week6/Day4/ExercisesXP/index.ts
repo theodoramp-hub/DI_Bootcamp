@@ -51,12 +51,11 @@
 // // let FirstElementBoolean = <string>getFirstElement([true, false]);
 // // console.log(FirstElementBoolean); 
 
-//Exercise 5: Generic Constraints
+// //Exercise 5: Generic Constraints
 
-function loglength<T>(items: T[]): T {
-    let Length = Math.floor(items.length);
-    return items[Length];
-}
+// function loglength<T extends { length: number }>(items: T): number {
+//     return items.length;
+// }
 
-let numbers = [1, 2, 3, 4, 5];
-console.log(loglength(numbers)); 
+// let numbers = [2, 5, 10, 20, 30];
+// console.log(loglength(numbers)); 

@@ -37,8 +37,7 @@
 // // console.log(FirstElementBoolean); 
 //Exercise 5: Generic Constraints
 function loglength(items) {
-    let Length = Math.floor(items.length);
-    return items[Length];
+    return items.length;
 }
-let numbers = [1, 2, 3, 4, 5];
+let numbers = [2, 5, 10, 20, 30];
 console.log(loglength(numbers));
