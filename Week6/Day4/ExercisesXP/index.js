@@ -35,9 +35,41 @@
 // console.log(FirstElementString); 
 // // let FirstElementBoolean = <string>getFirstElement([true, false]);
 // // console.log(FirstElementBoolean); 
-//Exercise 5: Generic Constraints
-function loglength(items) {
-    return items.length;
+// //Exercise 5: Generic Constraints
+// function loglength<T extends { length: number }>(items: T): number {
+//     return items.length;
+// }
+// let numbers = [2, 5, 10, 20, 30];
+// console.log(loglength(numbers)); 
+// //Exercise 6: Intersection Types and Type Guards
+// type Person = {
+//     name: string;
+//     age: number;
+// }
+// type Job = {
+//     position: string;
+//     department: string;
+// }
+// type Employee = Person & Job;
+// function describeEmployee(employee: Employee): string {
+//     if (employee.position === "Manager") {
+//         return `${employee.name} is a Manager in the ${employee.department} department.`;
+//     } else if (employee.position === "Developer") {
+//         return `${employee.name} is a Developer in the ${employee.department} department.`;
+//     } else {
+//         return `${employee.name} is an Employee in the ${employee.department} department.`;
+//     }
+// }
+// let employee: Employee = {
+//     name: "Maria",
+//     age: 40,
+//     position: "Developer",
+//     department: "Logistics",
+// };
+// console.log(describeEmployee(employee)); 
+//Exercise 7: Type Assertions and Generic Constraints
+function formatInput(input) {
+    const text = input.toString();
+    return text;
 }
-let numbers = [2, 5, 10, 20, 30];
-console.log(loglength(numbers));
+console.log(formatInput(46));
